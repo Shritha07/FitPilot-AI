@@ -1,0 +1,82 @@
+[
+  {
+    "name": "Bodyweight Squat",
+    "category": "Lower body",
+    "level": "Beginner",
+    "targets": "Quadriceps, glutes and core",
+    "equipment": "None",
+    "instructions": "Stand with feet around shoulder-width apart. Brace your trunk, bend at the hips and knees, and lower only as far as you can while keeping control. Push through the whole foot to stand.",
+    "common_mistake": "Allowing the knees to collapse inward or losing balance.",
+    "safety": "Use a comfortable range of motion and stop if you feel sharp pain."
+  },
+  {
+    "name": "Wall Push-up",
+    "category": "Upper body",
+    "level": "Beginner",
+    "targets": "Chest, shoulders and triceps",
+    "equipment": "Wall",
+    "instructions": "Place hands on a stable wall at chest height. Keep your body aligned, bend your elbows to bring your chest toward the wall, then press back.",
+    "common_mistake": "Arching the lower back or moving the head forward.",
+    "safety": "Use a stable wall and keep the movement controlled."
+  },
+  {
+    "name": "Glute Bridge",
+    "category": "Lower body",
+    "level": "Beginner",
+    "targets": "Glutes and hamstrings",
+    "equipment": "Mat or comfortable floor",
+    "instructions": "Lie on your back with knees bent and feet flat. Brace gently, press through your feet and lift your hips until your torso and thighs form a comfortable line. Lower slowly.",
+    "common_mistake": "Overarching the lower back at the top.",
+    "safety": "Avoid forcing the range; stop if the movement causes pain."
+  },
+  {
+    "name": "Bird Dog",
+    "category": "Core",
+    "level": "Beginner",
+    "targets": "Core, back and glutes",
+    "equipment": "Mat",
+    "instructions": "Start on hands and knees. Extend the opposite arm and leg while keeping your trunk steady. Pause briefly, return with control and alternate sides.",
+    "common_mistake": "Rotating the hips or arching the back.",
+    "safety": "Move slowly and use a smaller range if balance is difficult."
+  },
+  {
+    "name": "Forearm Plank",
+    "category": "Core",
+    "level": "Intermediate",
+    "targets": "Abdominals, shoulders and trunk stabilizers",
+    "equipment": "Mat",
+    "instructions": "Place forearms on the floor and extend your legs. Keep your body in a straight, comfortable line and breathe normally. End the hold before your form breaks.",
+    "common_mistake": "Letting the hips sag or holding the breath.",
+    "safety": "Use a knee plank as an easier alternative; stop if you feel pain."
+  },
+  {
+    "name": "Reverse Lunge",
+    "category": "Lower body",
+    "level": "Intermediate",
+    "targets": "Quadriceps, glutes and hamstrings",
+    "equipment": "None",
+    "instructions": "Stand tall, step one foot backward and bend both knees within a comfortable range. Push through the front foot to return. Alternate sides.",
+    "common_mistake": "Taking a step that is too narrow or losing balance.",
+    "safety": "Hold a stable support if needed and avoid painful depth."
+  },
+  {
+    "name": "March in Place",
+    "category": "Cardio",
+    "level": "Beginner",
+    "targets": "Cardiovascular system and lower body",
+    "equipment": "None",
+    "instructions": "Stand tall and march at a comfortable pace, lifting each foot in turn. Swing your arms naturally and maintain steady breathing.",
+    "common_mistake": "Starting too fast or leaning backward.",
+    "safety": "Use a clear, non-slip area and reduce pace if breathless."
+  },
+  {
+    "name": "Standing Calf Raise",
+    "category": "Lower body",
+    "level": "Beginner",
+    "targets": "Calf muscles",
+    "equipment": "Stable support optional",
+    "instructions": "Stand with feet hip-width apart. Rise onto the balls of your feet, pause briefly, then lower slowly.",
+    "common_mistake": "Bouncing through repetitions.",
+    "safety": "Use support for balance and keep the movement controlled."
+  }
+]
